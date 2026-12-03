@@ -1,0 +1,20 @@
+﻿metric_id,subject,category,metric,value,unit,evidence_level,confidence,value_status,note
+T01,tick,axis_tick,tick_year,1840,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 1 条
+T02,tick,axis_tick,tick_year,1850,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 2 条
+T03,tick,axis_tick,tick_year,1860,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 3 条
+T04,tick,axis_tick,tick_year,1900,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 4 条
+T05,tick,axis_tick,tick_year,1950,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 5 条
+T06,tick,axis_tick,tick_year,1960,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 6 条
+T07,tick,axis_tick,tick_year,2000,year,图面转录,high,reported,大号斜体年代刻度，自上而下第 7 条
+D01,node,era_event_gap,gap_years,4,year,图面计算,high,reported,对应 N01：event_year − era_year；算式见 02-基础数据集.md §9.2
+D02,node,era_event_gap,gap_years,3,year,图面计算,high,reported,对应 N02：event_year − era_year；算式见 02-基础数据集.md §9.2
+D03,node,era_event_gap,gap_years,9,year,图面计算,high,reported,对应 N04：event_year − era_year；算式见 02-基础数据集.md §9.2
+D04,node,era_event_gap,gap_years,0,year,图面计算,high,reported,对应 N06：event_year − era_year；算式见 02-基础数据集.md §9.2
+D05,node,era_event_gap,gap_years,1,year,图面计算,high,reported,对应 N10：event_year − era_year；算式见 02-基础数据集.md §9.2
+D06,node,era_event_gap,gap_years,1,year,图面计算,high,reported,对应 N11：event_year − era_year；算式见 02-基础数据集.md §9.2
+C01,image,canvas_fact,image_width_px,600,px,图面转录,high,reported,原图宽度；非作品原始分辨率
+C02,image,canvas_fact,image_height_px,1200,px,图面转录,high,reported,原图高度；非作品原始分辨率
+C03,axis,canvas_fact,event_node_count,11,count,图面计算,high,reported,由 N01–N11 计数
+C04,axis,canvas_fact,era_tick_count,7,count,图面计算,high,reported,由 T01–T07 计数
+C05,annotation,canvas_fact,red_circle_count,4,count,图面可辨,mid,reported,髋部小圆 1＋股骨中段 1＋胫骨中段 1＋左下标题大圆 1
+C06,annotation,canvas_fact,unreadable_red_circle_count,1,count,图面可辨,mid,reported,髋部红圆小字与骨骼线稿重叠，标 not_readable

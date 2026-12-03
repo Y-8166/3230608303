@@ -1,0 +1,12 @@
+﻿node_id,seq,era_year,event_year,person,organization,description_en,description_zh,evidence_level,confidence,value_status,note
+N01,1,1840,1844,Francis Rynd,Dublin's Mental Hospital,"Francis Rynd, an Irish physician at Dublin's Mental Hospital, invents the hollow needle.",爱尔兰医师 Francis Rynd 发明空心针,图面转录,high,reported,大号年代 1840 与红字事件年份 1844 不一致，gap=4
+N02,2,1850,1853,Charles Gabriel Pravaz,,"Charles Gabriel Pravaz, a French surgeon, develops the first metal syringe.",法国外科医师 Pravaz 研制首支金属注射器,图面转录,high,reported,a French surgeon 是职业描述，不录为机构；gap=3
+N03,3,,1853,Alexander Wood,,"Alexander Wood, a Scottish physician, devises the first subcutaneous injection method and becomes the first to inject a patient with morphine.",苏格兰医师 Wood 创皮下注射法并首例注射吗啡,图面转录,high,reported,该节点无独立年代刻度，era_year 结构性空缺（not_applicable）；与 N02 同为 1853，保留两行不合并
+N04,4,1860,1869,Hermann Wülfling Luer,,"The first all-glass syringe is developed by Hermann Wülfling Luer, a German instrument maker.",德国器械师 Luer 制成首支全玻璃注射器,图面转录,high,reported,gap=9，为 6 组配对中最大偏差
+N05,5,1900,,,,Glass syringes become more commonly used: interchangeable parts now allowed syringes to be sterilized and reused up to 20 times before being replaced.,玻璃注射器普及；可换零件使其可消毒复用至 20 次,图面转录,mid,not_reported,该段只印大号年代 1900，未见独立红字事件年份；不得把 era_year 升格为 event_year
+N06,6,1950,1950,Arthur E. Smith,,Arthur E. Smith receives 8 patents for disposable syringes.,A. E. Smith 获 8 项一次性注射器专利,图面转录,high,reported,唯一 gap=0 的配对
+N07,7,,1954,,Becton Dickinson Co.,Becton Dickinson Co. mass-produces the first glass disposable syringe for the administration of Dr. Salk's polio vaccine.,BD 公司量产首支玻璃一次性注射器，用于 Salk 脊灰疫苗,图面转录,high,reported,无独立年代刻度；说明中提及 Dr. Salk，非本事件主角故 person 留空
+N08,8,,1955,Zbislaw Roehr,,"Zbislaw Roehr designs the first plastic disposable syringe, called Monoject, which replaces standard glass syringes.",Roehr 设计首支塑料一次性注射器 Monoject,图面转录,high,reported,无独立年代刻度
+N09,9,,1956,Colin Murdoch,,"Colin Murdoch, a New Zealand pharmacist, invents the disposable, plastic syringe still in use today.",新西兰药剂师 Murdoch 发明沿用至今的一次性塑料注射器,图面转录,high,reported,无独立年代刻度
+N10,10,1960,1961,,Becton Dickinson Co.,"Becton Dickinson Co. introduces its first plastic disposable syringe, called BD Plastipak.",BD 推出首支塑料一次性注射器 Plastipak,图面转录,high,reported,gap=1
+N11,11,2000,2001,Marc Koska,,"Marc Koska designs a non-reusable K1 auto-disable syringe to prevent cross-infection between patients in India and Africa, where syringes are reused up to 100 times.",Marc Koska 设计 K1 自毁式注射器以防交叉感染,图面转录,high,reported,终点；gap=1
