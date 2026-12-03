@@ -1,0 +1,32 @@
+﻿metric_id,category,item,value,unit,formula_or_basis,source_level
+M01,图例换算,1 cube 代表的碳量,0.001,Gt C,One cube represents 1 million metric tons of carbon；1 Gt C = 1000 million metric tons,图面转录
+M02,图例换算,1 Gt C 对应立方体数,1000,cube,One thousand cubes represent 1 Gigaton of Carbon (Gt C),图面转录
+M03,结构清点,类群（数值标签）数,11,group,数图面 11 个数值标签,本库清点
+M04,结构清点,左列标签数,6,label,Arthropods Marine / Annelids / Mollusks / Livestock / Humans / Wild Mammals,本库清点
+M05,结构清点,右列标签数,5,label,Fish / Arthropods Terrestrial / Cnidarians / Nematodes / Wild Birds,本库清点
+M06,数值复算,11 类群生物量合计,2.589,Gt C,SUM(biomass_gt_c) = 1.0+0.7+0.2+0.2+0.2+0.1+0.1+0.06+0.02+0.007+0.002,本库计算
+M07,数值复算,最大值,1.0,Gt C,MAX(biomass_gt_c),本库计算
+M08,数值复算,最小值,0.002,Gt C,MIN(biomass_gt_c),本库计算
+M09,数值复算,极差,0.998,Gt C,1.0 − 0.002,本库计算
+M10,数值复算,最大／最小倍数,500,倍,1.0 ÷ 0.002,本库计算
+M11,计数换算,11 类群折算立方体总数,2589,cube,2.589 Gt C × 1000 cube/Gt C,本库计算
+M12,计数换算,Marine Arthropods 折算立方体数,1000,cube,1.0 × 1000,本库计算
+M13,计数换算,Fish 折算立方体数,700,cube,0.7 × 1000,本库计算
+M14,计数换算,0.2 Gt C 各类群折算立方体数,200,cube,0.2 × 1000（3 组并列）,本库计算
+M15,计数换算,0.1 Gt C 各类群折算立方体数,100,cube,0.1 × 1000（2 组并列）,本库计算
+M16,计数换算,Humans 折算立方体数,60,cube,0.06 × 1000,本库计算
+M17,计数换算,Nematodes 折算立方体数,20,cube,0.02 × 1000,本库计算
+M18,计数换算,Wild Mammals 折算立方体数,7,cube,0.007 × 1000,本库计算
+M19,计数换算,Wild Birds 折算立方体数,2,cube,0.002 × 1000,本库计算
+M20,并列清点,0.2 Gt C 并列组数,3,group,Annelids / Arthropods Terrestrial / Mollusks,本库清点
+M21,并列清点,0.1 Gt C 并列组数,2,group,Cnidarians / Livestock,本库清点
+M22,网格观察,顶面每行小立方体数,10,cube,高倍放大后顶面网格可数,图面观察
+M23,网格观察,顶层侧面网格层数,10,layer,高倍放大后侧面网格可数,图面观察
+M24,网格观察,顶层小立方体总数,1000,cube,10 × 10 × 10 = 1000 cube = 1 Gt C，与图例自洽,本库计算
+M25,画布事实,图版宽,990,px,读取 JPEG 文件头,图面测量
+M26,画布事实,图版高,1920,px,读取 JPEG 文件头,图面测量
+M27,文字结论复核,largest proportion 对应类群,Arthropods Marine,—,1.0 为 11 值中最大，与图面文字一致,本库判读
+M28,文字结论复核,second largest 对应类群,Fish,—,0.7 为 11 值中第二，与图面文字一致,本库判读
+M29,文字结论复核,smallest 对应类群,Wild Birds,—,0.002 为 11 值中最小，与图面文字一致,本库判读
+M30,缺失项,作者／机构／出处,not_reported,—,底部横条无任何文字；图面无署名、网址、刊物名,缺失
+M31,缺失项,精确色值／物种总数实测值,not_reported,—,图面未给出，禁止据缩图反推,缺失
