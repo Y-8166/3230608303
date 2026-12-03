@@ -1,0 +1,10 @@
+﻿node_id,seq,label_ja,label_zh,caption_ja,caption_lines,zone,connector,path_role,evidence_level,confidence,note
+N01,1,くちの なか,口中,たべものは はで かみくだかれるよ。 だえきは たべものを なめらかに して、 したは くちの なかの たべものを まぜるよ。,6,upper_left,blue_dashed_leader,main_path,图面转录,high,起点；说明含牙齿嚼碎・唾液润滑・舌头搅拌三个动作
+N02,2,しょくどう,食道,こまかく なった たべものは しょくどうを とおって、 いの なかに はいって いくよ。,3,upper_mid,blue_dashed_leader,main_path,图面转录,high,「い」为胃的假名表记；承接词提示向下一站推进
+N03,3,い,胃,「いえき」と いう えきたいを つくって、 たべものを とかすよ。,3,upper_right,blue_dashed_leader,main_path,图面转录,high,标签为单假名「い」；黄色胃体上方
+N04,4,じゅうにしちょう,十二指肠,かんぞうで つくられた 「たんじゅう」と いう えきたいで、 さらに たべものを とかすよ。,4,lower_left,blue_dashed_leader,auxiliary_organ,图面转录,high,承接词「さらに」；本库判为辅助器官 非食物穿行主路径
+N05,5,すいぞう,胰腺,「すいえき」と いう えきたいを だして、 たべものを もっと こまかく とかすよ。,4,lower_right,blue_dashed_leader,auxiliary_organ,图面转录,high,承接词「もっと こまかく」；本库判为辅助器官
+N06,6,かんぞう,肝脏,しょうちょうから おくられた えいようを たくわえたり、 べつの ものに つくりかえたり するよ。,5,lower_left,blue_dashed_leader,auxiliary_organ,图面转录,high,深红色大色块；说明为贮存与转化 非穿行站
+N07,7,しょうちょう,小肠,とかされた たべものから えいようを とりだして かんぞうに おくるよ。,4,lower_right,blue_dashed_leader,main_path,图面转录,high,「とかされた」承接胃与十二指肠的溶解；图面原文写送到肝臓 逐字转录不纠正
+N08,8,だいちょう,大肠,しょうちょうで えいようを とりだされた たべものの かすから、 すいぶんを とりだして かんぞうに おくるよ。,5,lower_left,blue_dashed_leader,main_path,图面转录,high,图面原文末行亦写「かんぞうに おくるよ」 与 N07 相同 逐字转录不改写
+N09,9,こうもん,肛门,ふだんは とじて いて、 うんちを だす ときに ひらくよ。,2,bottom_right,blue_dashed_leader,main_path,图面转录,high,终点；下方即「うんち」小字标注与褐色椭圆

@@ -1,0 +1,22 @@
+﻿metric_id,subject,category,metric,value,unit,evidence_level,confidence,value_status,note
+M01,node,caption_lines,line_count,6,line,图面清点,high,reported,N01 说明段在图面上的行数
+M02,node,caption_lines,line_count,3,line,图面清点,high,reported,N02 说明段在图面上的行数
+M03,node,caption_lines,line_count,3,line,图面清点,high,reported,N03 说明段在图面上的行数
+M04,node,caption_lines,line_count,4,line,图面清点,high,reported,N04 说明段在图面上的行数
+M05,node,caption_lines,line_count,4,line,图面清点,high,reported,N05 说明段在图面上的行数
+M06,node,caption_lines,line_count,5,line,图面清点,high,reported,N06 说明段在图面上的行数
+M07,node,caption_lines,line_count,4,line,图面清点,high,reported,N07 说明段在图面上的行数
+M08,node,caption_lines,line_count,5,line,图面清点,high,reported,N08 说明段在图面上的行数
+M09,node,caption_lines,line_count,2,line,图面清点,high,reported,N09 说明段在图面上的行数
+M10,node,node_count,count,9,count,图面计算,high,reported,N01–N09 共 9 个蓝色胶囊标签
+M11,node,caption_lines,line_count_sum,36,line,图面计算,high,reported,6+3+3+4+4+5+4+5+2=36
+M12,node,path_role,main_path_count,6,count,本库判读,mid,reported,口・食道・胃・小肠・大肠・肛门
+M13,node,path_role,auxiliary_organ_count,3,count,本库判读,mid,reported,十二指肠・胰腺・肝脏
+M14,annotation,supplement,supplement_block_count,4,count,图面可辨,high,reported,黄框・绿圆・白区说明・紫圆
+M15,annotation,short_label,short_label_count,2,count,图面可辨,high,reported,たべもの / うんち
+M16,layout,column,left_column_count,5,count,图面清点,high,reported,くちの なか／しょくどう／かんぞう／じゅうにしちょう／だいちょう
+M17,layout,column,right_column_count,4,count,图面清点,high,reported,い／すいぞう／しょうちょう／こうもん
+M18,image,page,page_number_count,2,count,图面可辨,high,reported,印刷页码 10 与 11 非作品数据
+M19,decoration,worker_figure,figure_count,,count,缺失,mid,not_reported,拟人工厂小人为装饰性重复 无计数声明 按纪律不作为统计对象
+M20,image,canvas_fact,image_width_px,736,px,图面转录,high,reported,原图宽度 非作品原始分辨率
+M21,image,canvas_fact,image_height_px,1305,px,图面转录,high,reported,原图高度 非作品原始分辨率
