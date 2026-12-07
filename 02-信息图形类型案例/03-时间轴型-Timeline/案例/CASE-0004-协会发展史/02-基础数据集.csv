@@ -1,0 +1,15 @@
+﻿seq,year,event_de,event_zh,path_zone,side,disc_form,disc_color,member_count,member_count_status,text_status,source_level
+1,1979,Erster Standort des Vereins Dialog in der Hegergasse,协会第一个会址（Hegergasse）,螺旋中心,center,螺旋节点标记,not_readable,,not_readable,partial,图面转录
+2,1982,Eigenständiger Verein Dialog,协会独立,螺旋段,left,螺旋节点标记,not_readable,,not_readable,readable,图面转录
+3,1985,Emanzipation der ambulanten Suchttherapie,门诊戒瘾治疗的独立化,螺旋段,center,螺旋节点标记,绿,,not_readable,readable,图面转录
+4,1995,Sucht und Beschäftigung,成瘾与就业,螺旋出口,right,放射线束圆盘,橙黄,,not_readable,partial,图面转录
+5,1999,Integrative Suchtberatung,整合式戒瘾咨询,上升段,right,放射线束圆盘,蓝紫,,not_readable,partial,图面转录
+6,2000,not_readable,not_readable,上升段,center,放射线束圆盘,橙,,not_readable,not_readable,图面转录
+7,2001,Qualitätsmanagementsystem nach EN Standards / Gendergerechte Suchtarbeit,按 EN 标准的质量管理体系／性别敏感的戒瘾工作,上升段,left,放射线束圆盘,红,,not_readable,readable,图面转录
+8,2003,EU-Projekt drugaddicts at work,欧盟项目 drugaddicts at work,上升段,left,放射线束圆盘,青绿,,not_readable,readable,图面转录
+9,2005,Integrative Suchtberatung Gutenbergstraße,古腾堡街整合式戒瘾咨询,上升段,left,放射线束圆盘,黄,,not_readable,partial,图面转录
+10,2006,Servicestelle für Prävention und Früherkennung,预防与早期识别服务处,上升段,left,放射线束圆盘,蓝,,not_readable,readable,图面转录
+11,2007,Suchprävention und Früherkennung,戒瘾预防与早期识别,上升段,left,放射线束圆盘,粉紫,,not_readable,partial,图面转录
+12,2008,not_reported,not_reported,上升段,center,放射线束圆盘,黄绿,,not_readable,not_reported,图面转录
+13,2009,not_readable,not_readable,顶部段,center,放射线束圆盘,黄绿,,not_readable,not_readable,图面转录
+14,2010,not_readable,not_readable,顶部段,right,放射线束圆盘,绿,,not_readable,not_readable,图面转录
