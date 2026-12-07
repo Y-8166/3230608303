@@ -1,0 +1,84 @@
+﻿block_id,block_name,seq,item_id,item_name,text_en,value,unit,value_status,visual_form,source_level,note
+B01,HEADER,1,B01-01,masthead,"WEDNESDAY, APRIL 17, 2024 | THE STRAITS TIMES",,,not_reported,报头文字,图面转录,
+B01,HEADER,2,B01-02,section,living well | life | C3,,,not_reported,报头栏目,图面转录,
+B01,HEADER,3,B01-03,main_title,GOING BANANAS!,,,not_reported,斜排超大黑体标题,图面转录,沿香蕉弧度自左下向右上斜排，占全版中右部
+B01,HEADER,4,B01-04,subtitle,The Straits Times artist Jaster Ngui looks at the appeal of the popular fruit for National Banana Day on April 17,,,partial,沿香蕉弧斜排小字,图面转录,署名人名经 3 倍裁切复核为 Jaster Ngui；整版缩读曾误作 Javier Ng，已订正；末尾 on April 17 为竖排小字
+B01,HEADER,5,B01-05,footer_site,facts.coloringyes.com,,,not_reported,页脚网站名,图面转录,非原刊署名，疑为转载／聚合站点水印；不作为原作品出处
+B02,WORLD MAP,1,B02-01,ARCTIC OCEAN,ARCTIC OCEAN,,,not_reported,海洋标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,2,B02-02,PACIFIC OCEAN,PACIFIC OCEAN,,,not_reported,海洋标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,3,B02-03,ATLANTIC OCEAN,ATLANTIC OCEAN,,,not_reported,海洋标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,4,B02-04,INDIAN OCEAN,INDIAN OCEAN,,,not_reported,海洋标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,5,B02-05,United States of America,United States of America,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,6,B02-06,Guatemala,Guatemala,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,7,B02-07,Ecuador,Ecuador,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,8,B02-08,Colombia,Colombia,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,9,B02-09,Brazil,Brazil,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,10,B02-10,Angola,Angola,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,11,B02-11,Tanzania,Tanzania,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,12,B02-12,Russia,Russia,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,13,B02-13,China,China,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,14,B02-14,India,India,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,15,B02-15,Indonesia,Indonesia,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,16,B02-16,Philippines,Philippines,,,not_reported,国家标注,图面转录,橙色分级设色，无数值图例与分档说明；仅记录标签，不转录任何数值
+B02,WORLD MAP,17,B02-17,map_legend_box,Largest banana producers,,,not_readable,左上深橙小方框,整版缩读,整版缩读疑似该文字；多轮高倍局部未能可靠定位方框，按纪律不转录为可读值
+B03,5 COMMON BANANAS,1,B03-01,CAVENDISH,The most common banana cultivar as seen in supermarkets. Widely grown and exported globally.,,,not_reported,实物香蕉照片 + 名称 + 说明,图面转录,
+B03,5 COMMON BANANAS,2,B03-02,PISANG RAJAH,Considered the king of bananas for eating and cooking. Robust taste with well-balanced sweetness and acidity.,,,not_reported,实物香蕉照片 + 名称 + 说明,图面转录,
+B03,5 COMMON BANANAS,3,B03-03,PLANTAIN,"Starchy and very firm, plantains are used mainly in savoury dishes and to make snacks, such as banana chips.",,,not_reported,实物香蕉照片 + 名称 + 说明,图面转录,
+B03,5 COMMON BANANAS,4,B03-04,PISANG MERAH,"Milder and creamier in texture, these bananas blacken only faintly.",,,not_reported,实物香蕉照片 + 名称 + 说明,图面转录,5 个品种经 4 倍裁切复核；整版缩读曾出现 PISANG MASAK HIJAU 误读，已订正
+B03,5 COMMON BANANAS,5,B03-05,PISANG BERANGAN,"Also called ang bak chio, which means red-fleshed bananas in Hokkien. Best eaten uncooked.",,,not_reported,实物香蕉照片 + 名称 + 说明,图面转录,5 个品种经 4 倍裁切复核；整版缩读曾出现 PISANG MASAK HIJAU 误读，已订正
+B04,BANANA BUSINESS,1,B04-01,block_title,BANANA BUSINESS,,,not_reported,板块标题,图面转录,
+B04,BANANA BUSINESS,2,B04-02,block_intro,Banana production can be extremely lucrative. India is the No. 1 producer of bananas in the world by a significant margin.,,,not_reported,板块说明,图面转录,
+B04,BANANA BUSINESS,3,B04-03,axis_label,Banana production (Million tonnes),,,not_reported,纵轴标签（竖排）,图面转录,
+B04,BANANA BUSINESS,4,B04-04,India,India,30.5,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,5,B04-05,China,China,12,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,6,B04-06,Indonesia,Indonesia,7.3,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,7,B04-07,Brazil,Brazil,6.8,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,8,B04-08,Ecuador,Ecuador,6.6,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,9,B04-09,Philippines,Philippines,6,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,10,B04-10,Guatemala,Guatemala,4.3,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,11,B04-11,Angola,Angola,4,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,12,B04-12,Tanzania,Tanzania,3.4,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B04,BANANA BUSINESS,13,B04-13,Colombia,Colombia,2.9,Million tonnes,ok,并列条形（降序，首柱深绿余柱浅绿）,图面转录,
+B05,10 HEALTH BENEFITS,1,B05-01,Help to fight depression,Help to fight depression,,,not_reported,黄色圆形图标（人头剪影 + 云）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,2,B05-02,Regulate bowel system,Regulate bowel system,,,not_reported,黄色圆形图标（胃）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,3,B05-03,Reduce blood pressure,Reduce blood pressure,,,not_reported,黄色圆形图标（心 + 血压表盘）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,4,B05-04,Strengthen bones,Strengthen bones,,,not_reported,黄色圆形图标（关节/骨）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,5,B05-05,Help one quit smoking,Help one quit smoking,,,not_reported,黄色圆形图标（禁止吸烟）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,6,B05-06,Prevent anaemia,Prevent anaemia,,,not_reported,黄色圆形图标（血滴）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,7,B05-07,Provide energy,Provide energy,,,not_reported,黄色圆形图标（闪电）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,8,B05-08,Alleviate menstrual pains,Alleviate menstrual pains,,,not_reported,黄色圆形图标（孕妇剪影）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,9,B05-09,Power brains,Power brains,,,not_reported,黄色圆形图标（脑）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B05,10 HEALTH BENEFITS,10,B05-10,Prevent ulcers,Prevent ulcers,,,not_reported,黄色圆形图标（胃/T恤形）+ 短句,图面转录,图标为类别符号，不计数量；无「1 图标 = N 单位」声明
+B06,PEEL,1,B06-01,peel_claim,12% of a banana's weight is the peel,12,per cent,ok,绿色超大数字 + peel 黑体大字,图面转录,副句：Stop throwing away banana peels. Here is how they can be put to good use.
+B06,PEEL,2,B06-02,WATER BOOST,"Chop up the peel, put it in a jar filled with water for about an hour, then use the water on plants. It helps plants develop stronger roots and strengthens their stems.",,,not_reported,绿/米白交替横条 + 黑色圆形线性图标,图面转录,
+B06,PEEL,3,B06-03,COMPOST,"Banana peels break down quickly, adding plenty of nutrients to the soil for plants.",,,not_reported,绿/米白交替横条 + 黑色圆形线性图标,图面转录,
+B06,PEEL,4,B06-04,HOME REMEDY,"Rub the peel over bug bites, rashes or psoriasis patches to reduce itchiness and promote healing.",,,not_reported,绿/米白交替横条 + 黑色圆形线性图标,图面转录,
+B06,PEEL,5,B06-05,MEAT TENDERISER,"Add a ripe banana peel to a roasting pan to keep boneless, skinless cuts of meat from toughening up and drying out during cooking.",,,not_reported,绿/米白交替横条 + 黑色圆形线性图标,图面转录,
+B06,PEEL,6,B06-06,LEATHER AND SILVER POLISH,Rub the inner side of the banana peel on leather and buff with a soft cloth. Blend a peel with water and use the mixture to make silver shine.,,,not_reported,绿/米白交替横条 + 黑色圆形线性图标,图面转录,
+B07,PLANT ANATOMY,1,B07-01,BANANA LEAVES,"Commonly used for steaming, rolling and wrapping food in Asia. Drinking boiled banana leaves may aid digestion and heal ulcers and wounds. It is rich in antioxidants, which can help to protect the body against cell damage and chronic diseases.",,,not_reported,中央香蕉植株插画 + 弧形引线 + 绿色标签,图面转录,局部「整体—部件」分解；不构成全图层级骨架
+B07,PLANT ANATOMY,2,B07-02,BANANA FLOWER,It is claimed that it may aid in controlling diabetes. It is nutrient-dense and high in fibre.,,,not_reported,中央香蕉植株插画 + 弧形引线 + 绿色标签,图面转录,局部「整体—部件」分解；不构成全图层级骨架
+B07,PLANT ANATOMY,3,B07-03,BANANA STEM,"It is rich in vitamin B6 and potassium, which help to keep cholesterol and blood pressure levels in check.",,,not_reported,中央香蕉植株插画 + 弧形引线 + 绿色标签,图面转录,局部「整体—部件」分解；不构成全图层级骨架
+B08,NUTRITION,1,B08-01,nutrition_basis,Nutrition facts — Based on a medium-sized (118g) Cavendish banana,118,g,ok,紫色斜条 + 文字,图面转录,口径说明；8 个数值徽章均以此中等大小 Cavendish 香蕉为基准
+B08,NUTRITION,2,B08-02,nutrition_02,105,105,calories,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,3,B08-03,nutrition_03,protein,1.3,g,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,4,B08-04,nutrition_04,vitamin C,10.3,mg,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,5,B08-05,nutrition_05,magnesium,31.9,mg,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,6,B08-06,nutrition_06,fibre,3.1,g,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,7,B08-07,nutrition_07,potassium,422,mg,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B08,NUTRITION,8,B08-08,nutrition_08,sugars,14.4,mg,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,图面写 14.4mg sugars；按「照录不纠正」记录，单位与同类营养值量纲不一致，疑为排印误差，禁止据此与其它营养值合并或换算
+B08,NUTRITION,9,B08-09,nutrition_09,carbohydrate,27,g,ok,黑色圆形徽章（黄字数值 + 小字单位）,图面转录,
+B09,DID YOU KNOW?,1,B09-01,fact_01,Bananas are made of about 75 per cent water.,75,per cent,ok,黄色/米白交替横条,图面转录,整版缩读作 4 条，4 倍裁切复核实为 6 条
+B09,DID YOU KNOW?,2,B09-02,fact_02,Bananas float in water because they are less dense in comparison.,,,not_reported,黄色/米白交替横条,图面转录,
+B09,DID YOU KNOW?,3,B09-03,fact_03,Banana plants are not trees. They are classified as large herbaceous plants as they do not have a persistent or woody stem.,,,not_reported,黄色/米白交替横条,图面转录,
+B09,DID YOU KNOW?,4,B09-04,fact_04,"The banana is scientifically a berry, whereas the strawberry is not.",,,not_reported,黄色/米白交替横条,图面转录,
+B09,DID YOU KNOW?,5,B09-05,fact_05,Humans share about 50 per cent of our DNA with bananas.,50,per cent,ok,黄色/米白交替横条,图面转录,
+B09,DID YOU KNOW?,6,B09-06,fact_06,Bananas grow against gravity towards the sun. That is what gives them their distinctive curved shape.,,,not_reported,黄色/米白交替横条,图面转录,
+B10,BANANA FOOD,1,B10-01,Banana bread,"Created in 1843, it is called a quick bread because it does not contain yeast and uses baking powder instead. During the Great Depression, overripe bananas were used to make banana bread instead of being thrown away.",,,not_reported,实物照片 + 黄色说明块,图面转录,
+B10,BANANA FOOD,2,B10-02,Banana split,"Since its invention in 1904 by a pharmacy clerk from Pennsylvania, the banana split has become an iconic American dessert.",,,not_reported,实物照片 + 黄色说明块,图面转录,
+B10,BANANA FOOD,3,B10-03,Goreng pisang,"Prior to the arrival of the Portuguese in South-east Asia in the early 16th century, bananas were typically consumed raw. The introduction of flour by the ...",,,partial,实物照片 + 黄色说明块,图面转录,末句被底部米色页脚色块遮挡，余文 not_readable，不猜补
+B11,PLU CODE,1,B11-01,plu_explainer,The four-digit code 4011 indicates conventionally grown bananas with the use of pesticides. An organically grown banana that is not genetically modified would be tagged 94011.,4011,PLU code,ok,黑体说明 + 弧形箭头,图面转录,另给出 94011 作为有机非转基因对照码，两码并列记录
+B11,PLU CODE,2,B11-02,sticker,BANANA #4011,4011,PLU code,ok,绿色圆形贴纸标签（含香蕉图形与 ®）,图面转录,整版缩读曾误作 #401，4 倍裁切订正为 #4011
+B12,BOTTOM,1,B12-01,when_title,WHEN TO EAT A BANANA?,,,not_reported,深绿底白字标题,图面转录,
+B12,BOTTOM,2,B12-02,Underripe,Underripe,,,not_reported,左端绿色香蕉剪影 + 白字标签,图面转录,成熟度两端标签，靠颜色渐变表示连续变化；无文字说明
+B12,BOTTOM,3,B12-03,Overripe,Overripe,,,not_reported,右端深褐香蕉剪影 + 白字标签,图面转录,同上；与 Underripe 构成弱顺序，不构成全图时间轴
+B12,BOTTOM,4,B12-04,BANANA ART & FASHION,"The fashion world went bananas over Prada's 2011 summer collection, which featured the fruit on everything, from dresses to earrings.",,,not_reported,深绿底白字标题 + 说明 + 人物照片,图面转录,含孤立年份 2011，属局部事实，不改主属

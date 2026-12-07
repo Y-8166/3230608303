@@ -1,0 +1,38 @@
+﻿metric_id,category,item,value,unit,formula_or_basis,source_level
+M01,画布,原图宽,1195,px,PIL Image.size,像素测量
+M02,画布,原图高,1920,px,PIL Image.size,像素测量
+M03,画布,原图字节,379604,B,os.path.getsize（JPEG，未转码）,像素测量
+M04,清点,板块数,12,block,B01 报头／B02 地图／B03 品种／B04 柱图／B05 健康／B06 果皮／B07 植株／B08 营养／B09 冷知识／B10 食物／B11 编码／B12 底部,本库清点
+M05,清点,基础表条目数,83,row,02-基础数据集.csv 数据行数（不含表头）,本库清点
+M06,清点,柱状图国家数,10,country,B04 中 value_status=ok 的行数,本库清点
+M07,复算,10 国产量合计,83.8,Million tonnes,30.5+12+7.3+6.8+6.6+6+4.3+4+3.4+2.9；仅为图列 10 国之和，不是全球总产量,本库复算
+M08,复算,产量最大/最小倍数,10.52,×,30.5 / 2.9,本库复算
+M09,复算,India 占 10 国合计比,36.4,per cent,30.5 / 83.8,本库复算
+M10,清点,健康益处条目数,10,item,B05 行数（2 行 × 5 列）,本库清点
+M11,清点,新加坡常见品种数,5,item,B03 行数；与标题「5 COMMON BANANAS」自洽,本库清点
+M12,清点,香蕉皮用途数,5,item,B06 中 seq≥2 的行数,本库清点
+M13,清点,植株部位数,3,item,B07 行数（叶／花／茎）,本库清点
+M14,清点,营养数值徽章数,8,badge,B08 中 seq≥2 的行数,本库清点
+M15,清点,DID YOU KNOW 条数,6,item,B09 行数；整版缩读曾误作 4 条，4 倍裁切订正,本库清点
+M16,清点,BANANA FOOD 条数,3,item,B10 行数,本库清点
+M17,清点,可完整转录的数值个数,24,value,B04 10 国产量 + B06 1（12%）+ B08 9（8 徽章 + 118g 口径）+ B09 2（75%、50%）+ B11 2（4011、94011）,本库清点
+M18,边界,营养单位量纲,g / mg / calories,mixed,8 个徽章混用 g、mg、calories；禁止跨徽章求和、折算或求占比,本库清点
+M19,边界,单位存疑项,14.4mg sugars,,图面照录；同类糖值通常以 g 计，疑为排印误差，标疑点不纠正、不换算,整版缩读
+M20,边界,产量数据口径,,,柱状图无年份、无数据来源、无「全球」字样；禁止把 83.8 当作全球总产量或逐年序列,本库清点
+M21,边界,营养数据口径,118,g,Based on a medium-sized (118g) Cavendish banana；未取得原始检测数据,图面转录
+M22,口径,果皮占比,12,per cent,12% of a banana's weight is the peel,图面转录
+M23,口径,含水量,75,per cent,Bananas are made of about 75 per cent water,图面转录
+M24,口径,DNA 共享比例,50,per cent,Humans share about 50 per cent of our DNA with bananas,图面转录
+M25,口径,PLU 常规码,4011,code,The four-digit code 4011 indicates conventionally grown bananas,图面转录
+M26,口径,PLU 有机码,94011,code,An organically grown banana ... would be tagged 94011,图面转录
+M27,年代,香蕉面包创制年,1843,year,Created in 1843,图面转录
+M28,年代,香蕉船发明年,1904,year,Since its invention in 1904,图面转录
+M29,年代,Prada 系列年,2011,year,Prada's 2011 summer collection,图面转录
+M30,年代,刊期,2024-04-17,date,"WEDNESDAY, APRIL 17, 2024 | THE STRAITS TIMES",图面转录
+M31,缺失,not_readable 条目,2,item,B02-17 地图深橙小框文字、B10-03 Goreng pisang 说明末句,本库清点
+M32,缺失,not_reported 项,,,作者授权状态、原始数据表、产量统计年份、营养检测方法、地图分级设色分档阈值均未给出,本库清点
+M33,判定,叠合逻辑数,4,logic,编目（主）+ 地理（地图）+ 层级（植株分解）+ 编年（成熟度／孤立年份）；≥2 种叠合，落 01 混合型,本库清点
+M34,判定,ISOTYPE 四问通过数,0,of 4,等大／固定单位／可数／可变四问逐条不过；无「1 图符 = N 单位」声明；不建 06-ISOTYPE分析.md,本库清点
+M35,判定,dataset_status,partial,,多板块数值可转录，但存在 not_readable 文字、单位存疑项、无原始出处与无总量校验，未达 complete,本库清点
+M36,判定,置信度,mid,,图面可见事实经高倍裁切复核；无原作者数据／授权／传播效果佐证,本库清点
+M37,轮盘,六轴 AI 初评,4/4/1/5/4/4,1-5,抽象—具象／功能—装饰／密—疏／通用—定制／暗—明／连续—离散；AI 初评，待人工复核,本库清点
