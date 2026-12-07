@@ -1,0 +1,17 @@
+﻿metric_id,metric_key,metric_label_zh,value,unit,denominator,source_region,evidence_level,value_status
+M01,vascular_plant_count,维管植物数,178,种,,底部左栏,图面转录,reported
+M02,bryophyte_count,苔藓植物数,373,种,,底部左栏,图面转录,reported
+M03,lichen_count,地衣数,606,种,,底部左栏,图面转录,reported
+M04,fungi_count,真菌数,705,种,,底部左栏,图面转录,reported
+M05,red_listed_plant_count,红色名录维管植物,50,种,178 种维管植物（图面语境）,左下环图,图面转录,reported
+M06,productive_land_pct,具有较重要生物生产力陆地比例,10,百分比,总陆地面积,底部左地图,图面转录,reported
+M07,inner_fjord_plant_life_pct,内峡湾地区植物生命比例,75,百分比,plant life；统计定义未明,底部左地图,图面转录,reported
+M08,endemic_plant_species_count,特有植物物种数,3,种,,底部中左,图面转录,reported
+M09,arctic_vegetation_zone_count,北极植被分区数,3,区,,底部中右,图面转录,reported
+M10,average_plant_height,平均植物高度,17,cm,样本及算法未明,底部中右,图面转录,reported
+M11,zone_a_temperature_lower,A 区最暖月平均气温下限,5,°C,,分区图说明,图面转录,reported
+M12,zone_a_temperature_upper,A 区最暖月平均气温上限,7,°C,,分区图说明,图面转录,reported
+M13,zone_b_temperature_lower,B 区最暖月平均气温下限,3,°C,,分区图说明,图面转录,reported
+M14,zone_b_temperature_upper,B 区最暖月平均气温上限,5,°C,,分区图说明,图面转录,reported
+M15,zone_c_temperature_upper_exclusive,C 区最暖月平均气温上界（小于）,3,°C,,分区图说明,图面转录,reported
+M16,red_listed_share_pct,红色名录占比（条件复算）,28.09,百分比,178 种维管植物（假定同口径）,M05 / M01,图面计算,conditional

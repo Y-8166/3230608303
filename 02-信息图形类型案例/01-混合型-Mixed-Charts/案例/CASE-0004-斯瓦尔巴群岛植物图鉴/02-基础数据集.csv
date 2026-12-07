@@ -1,0 +1,12 @@
+﻿record_id,scientific_name,common_name_en,family,source_species_id,max_height_cm,soil_ph,source_region,evidence_level,value_status
+S01,Cassiope tetragona,Arctic bell-heather,,,,,外围左上,图面转录,not_readable
+S02,Saxifraga oppositifolia,Purple saxifrage,,,,,外围左中,图面转录,not_readable
+S03,Polygonum viviparum,Alpine bistort,,,,,外围左下,图面转录,not_readable
+S04,Oxyria digyna,Mountain sorrel,,,,,外围左下靠中,图面转录,not_readable
+S05,Salix polaris,Arctic willow,,,,,外围右上,图面转录,not_readable
+S06,Silene acaulis,Moss campion,,,,,外围右中,图面转录,not_readable
+S07,Papaver dahlianum,Svalbard poppy,,,,,外围右下,图面转录,not_readable
+S08,Betula nana,Dwarf birch,,,,,外围右下靠中,图面转录,not_readable
+S09,Potentilla x insularis,Svalbard cinquefoil,,,,,底部特有物种,图面转录,not_readable
+S10,Saxifraga svalbardensis,Svalbard saxifrage,,,,,底部特有物种,图面转录,not_readable
+S11,Puccinellia svalbardensis,Saltmarsh grass,,,,,底部特有物种,图面转录,not_readable
