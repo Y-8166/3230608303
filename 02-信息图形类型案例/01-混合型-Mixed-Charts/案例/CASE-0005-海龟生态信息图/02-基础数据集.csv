@@ -1,0 +1,22 @@
+﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
+1,1,特征—体长,特征,Pueden medir hasta 160 cm,160,cm,readable,图标+尺寸标注,L1,可达
+1,2,特征—体重,特征,Pueden pesar hasta 250 kg,250,kg,readable,图标+尺寸标注,L1,可达
+2,1,栖息地,栖息地,En todos los océanos del planeta,,,not_reported,世界地图,L1,各大洋
+3,1,食性,食性,"Algas, pastos marinos, esponjas, medusas",,,not_reported,实物图标列,L1,草食偏杂
+4,1,解剖—Caparazón,解剖,Caparazón（甲壳）,,,not_reported,放大镜圈注,L1,
+4,2,解剖—Mandíbula,解剖,Mandíbula（下颌）,,,not_reported,放大镜圈注,L1,
+4,3,解剖—Aletas,解剖,Aletas（鳍肢）,,,not_reported,放大镜圈注,L1,
+4,4,解剖—Pleistro,解剖,Pleistro（腹甲）,,,not_reported,放大镜圈注,L1,
+4,5,解剖—Cabeza,解剖,Cabeza（头部）,,,not_reported,放大镜圈注,L1,
+5,1,威胁—误捕,主要威胁,Pesca incidental,,,not_reported,插图+文字,L1,
+5,2,威胁—污染,主要威胁,Contaminación,,,not_reported,插图+文字,L1,
+5,3,威胁—取卵,主要威胁,Extracción de huevos,,,not_reported,插图+文字,L1,
+6,1,Tortuga Carey,濒危物种,Tortuga Carey,80000,,readable,横向条形,L1,值无单位/来源
+6,2,Tortuga Lora,濒危物种,Tortuga Lora,80000,,readable,横向条形,L1,值无单位/来源
+6,3,Tortuga Laúd,濒危物种,Tortuga Laúd,80000,,readable,横向条形,L1,值无单位/来源
+6,4,Tortuga Verde,濒危物种,Tortuga Verde,50000,,readable,横向条形,L1,值无单位/来源
+6,5,Tortuga Golfina,濒危物种,Tortuga Golfina,90000,,readable,横向条形,L1,值无单位/来源
+7,1,保护行动1,保护行动,Mantener las playas limpias,,,not_reported,编号列表,L1,
+7,2,保护行动2,保护行动,Proteger las playas,,,not_reported,编号列表,L1,
+7,3,保护行动3,保护行动,No consumir productos,,,not_reported,编号列表,L1,
+8,1,海龟 vs 陆龟,差异对比,"Marino: aletas para nadar, no puede meter la cabeza; Terrestre: patas, caparazón abovedado",,,not_reported,双龟对照,L1,

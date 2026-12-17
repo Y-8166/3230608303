@@ -1,0 +1,6 @@
+﻿metric_id,category,item,value,unit,formula_or_basis,source_level
+M01,物种条形,5 种最大值,90000,,max(物种条形值),L2
+M02,物种条形,5 种最小值,50000,,min(物种条形值),L2
+M03,物种条形,最高/最低倍数,1.8,×,90000/50000,L2
+M04,形态,体长上限,160,cm,图面文字,L1
+M05,形态,体重上限,250,kg,图面文字,L1

@@ -1,0 +1,11 @@
+﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
+1,1,标题,抬头,CAMERA / THE RECORD OF LIGHT,,,readable,横幅标题,L1,
+1,2,部件1,部件,Mode Dial,,,readable,引出线标注,L1,
+1,3,部件2,部件,Lens Mount,,,readable,引出线标注,L1,
+1,4,部件3,部件,Image Sensors,,,readable,引出线标注,L1,
+1,5,部件4,部件,Shutter,,,readable,引出线标注,L1,
+1,6,部件5,部件,Aperture,,,readable,引出线标注,L1,
+1,7,部件6,部件,ISO,,,readable,引出线标注,L1,
+2,1,HISTORY,辅助,Camera obscura / Daguerreotype / Calotype,,,not_reported,小图文,L1,
+2,2,HOW TO WORK,辅助,拍摄机制三步图解,,,not_readable,小图组,L1,韩文小字不可辨
+2,3,WHITE BALANCE,辅助,色温条（日光/阴天/白炽灯等）,,,not_reported,色温条,L1,
