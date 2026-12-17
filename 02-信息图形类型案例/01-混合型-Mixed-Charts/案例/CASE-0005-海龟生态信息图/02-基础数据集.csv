@@ -1,6 +1,6 @@
 ﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,特征—体长,特征,Pueden medir hasta 160 cm,160,cm,readable,图标+尺寸标注,L1,可达
-1,2,特征—体重,特征,Pueden pesar hasta 250 kg,250,kg,readable,图标+尺寸标注,L1,可达
+1,1,特征—体长,特征,Llegan a medir 51 a 150 cm,51-150,cm,readable,图标+尺寸标注,L1,区间非单值；原误记160
+1,2,特征—体重,特征,Pueden pesar 50 a 250 kg,50-250,kg,readable,图标+尺寸标注,L1,区间非单值；原误记250上限
 2,1,栖息地,栖息地,En todos los océanos del planeta,,,not_reported,世界地图,L1,各大洋
 3,1,食性,食性,"Algas, pastos marinos, esponjas, medusas",,,not_reported,实物图标列,L1,草食偏杂
 4,1,解剖—Caparazón,解剖,Caparazón（甲壳）,,,not_reported,放大镜圈注,L1,
@@ -11,12 +11,16 @@
 5,1,威胁—误捕,主要威胁,Pesca incidental,,,not_reported,插图+文字,L1,
 5,2,威胁—污染,主要威胁,Contaminación,,,not_reported,插图+文字,L1,
 5,3,威胁—取卵,主要威胁,Extracción de huevos,,,not_reported,插图+文字,L1,
-6,1,Tortuga Carey,濒危物种,Tortuga Carey,80000,,readable,横向条形,L1,值无单位/来源
-6,2,Tortuga Lora,濒危物种,Tortuga Lora,80000,,readable,横向条形,L1,值无单位/来源
-6,3,Tortuga Laúd,濒危物种,Tortuga Laúd,80000,,readable,横向条形,L1,值无单位/来源
-6,4,Tortuga Verde,濒危物种,Tortuga Verde,50000,,readable,横向条形,L1,值无单位/来源
-6,5,Tortuga Golfina,濒危物种,Tortuga Golfina,90000,,readable,横向条形,L1,值无单位/来源
+6,1,Tortuga Carey,濒危物种,Tortuga Carey,8000,ejemplares,readable,横向条形,L1,Especie en mayor PELIGRO 2025；原缩读值全错
+6,2,Tortuga Lora,濒危物种,Tortuga Lora,9000,ejemplares,readable,横向条形,L1,Especie en mayor PELIGRO 2025；原缩读值全错
+6,3,Tortuga Laúd,濒危物种,Tortuga Laúd,34000,ejemplares,readable,横向条形,L1,Especie en mayor PELIGRO 2025；原缩读值全错
+6,4,Tortuga Verde,濒危物种,Tortuga Verde,85000,ejemplares,readable,横向条形,L1,Especie en mayor PELIGRO 2025；原缩读值全错
+6,5,Tortuga Golfina,濒危物种,Tortuga Golfina,900000,ejemplares,readable,横向条形,L1,Especie en mayor PELIGRO 2025；原缩读值全错
 7,1,保护行动1,保护行动,Mantener las playas limpias,,,not_reported,编号列表,L1,
 7,2,保护行动2,保护行动,Proteger las playas,,,not_reported,编号列表,L1,
 7,3,保护行动3,保护行动,No consumir productos,,,not_reported,编号列表,L1,
 8,1,海龟 vs 陆龟,差异对比,"Marino: aletas para nadar, no puede meter la cabeza; Terrestre: patas, caparazón abovedado",,,not_reported,双龟对照,L1,
+1,3,特征—寿命,特征,viven aproximadamente 100 años,100, años,readable,图面文字,L1,约100年
+1,4,特征—游速,特征,Alcanzar 27 km/h nadando,27,km/h,readable,图面文字,L1,游泳速度
+1,5,特征—存活率,特征,entre una de cada 1000 y una de cada 10000 sobreviven,1/1000-1/10000,比例,readable,图面文字,L1,存活至成体比例
+1,6,特征—存在年限,特征,Han existido desde hace 110 millones de años,110,millones de años,readable,图面文字,L1,自恐龙时代

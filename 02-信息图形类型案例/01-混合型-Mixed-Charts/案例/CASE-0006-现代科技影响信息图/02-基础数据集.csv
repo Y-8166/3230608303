@@ -1,6 +1,6 @@
 ﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,饼图—互联网使用,Why urgent,75.9%,75.9,%,readable,饼图+引注,L1,引述 Philippines Statistics Authority
-1,2,饼图—其他,Why urgent,24.1%,24.1,%,readable,饼图,L1,
+1,1,饼图—互联网使用,Why urgent,73.9%,73.9,%,readable,饼图+引注,L1,引述 Philippines Statistics Authority
+1,2,饼图—其他,Why urgent,26.1%,26.1,%,readable,饼图,L1,
 2,1,20% 统计,Why urgent,20% of Filipino children experienced online sexual abuse and exploitation,20,%,readable,大号数字突出,L1,
 3,1,小节A,Why urgent,A. Unsecured Exposure to the Internet and Media,,,not_reported,编号小节,L1,
 3,2,小节B,Why urgent,B. Problematic Social Media Use being linked to poor mental health,,,not_reported,编号小节,L1,

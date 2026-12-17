@@ -1,6 +1,6 @@
 ﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
 1,1,总时间,抬头,TOTAL TIME 25 min,25,min,readable,徽章,L1,
-1,2,份量,抬头,YIELDS 2 servings,2,servings,readable,图标,L1,
+1,2,份量,抬头,YIELDS（图面4个碗状图标，无数字）,,,not_reported,图标,L1,原缩读臆造为2 servings，已按原图订正
 2,1,步骤1,步骤,"SET THE BASE — Sit in the Tomyum base in a litre of boiling water, cook 15 mins",15,min,readable,步骤+计时,L1,
 2,2,步骤2,步骤,"SPICE FOR ZING — Mix together seasonings, stir for 5 mins",5,min,readable,步骤+计时,L1,
 2,3,步骤3,步骤,JAZZ IT UP — Cook toppings: mushroom 15 min / chicken 15 min / shrimp 2 min,,,readable,步骤+计时,L1,
