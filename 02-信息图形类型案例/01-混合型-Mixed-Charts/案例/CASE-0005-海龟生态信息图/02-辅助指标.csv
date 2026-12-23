@@ -1,7 +1,0 @@
-﻿metric_id,category,item,value,unit,formula_or_basis,source_level
-M01,物种条形,5 种最大值,900000,ejemplares,max(物种条形值),L2
-M02,物种条形,5 种最小值,8000,ejemplares,min(物种条形值),L2
-M03,物种条形,最高/最低倍数,112.5,×,900000/8000,L2
-M04,形态,体长区间,51-150,cm,图面文字(Llegan a medir),L1
-M05,形态,体重区间,50-250,kg,图面文字(Pueden pesar),L1
-M06,形态,寿命,100,años,图面文字(aproximadamente),L1

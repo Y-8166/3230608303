@@ -1,8 +1,0 @@
-﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,折线/面积图样例×5,统计图,Title and Description of Statistics,,,not_reported,折线/面积,L1,占位标题
-2,1,饼图矩阵,统计图,多扇区饼图样例（约 12 枚）,,,not_reported,饼图,L1,示意
-3,1,环形标注图,统计图,环形图+引出标注,,,not_reported,环形图,L1,示意
-3,2,环形百分比,统计图,25% / 43% / 50% / 62% / 12%,,,not_reported,环形徽章,L1,占位值
-4,1,人物象形矩阵,象形图,人物剪影阵列（深浅两色）,,,not_reported,ISOTYPE 式矩阵,L1,示意
-5,1,油滴百分比,统计图,100% / 12% / 50% / 87% / 43%,,,not_reported,油滴形状,L1,占位值
-6,1,世界地图,地图,世界地图（高亮一点）,,,not_reported, choropleth 示意,L1,示意

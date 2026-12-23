@@ -1,4 +1,0 @@
-﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,场景类型,抬头,密集建筑剖面生活场景,,,readable,手绘剖面,L1,
-1,2,房间标注,剖面,Wohnzimmer / Schlafzimmer / Küche 等德文房间名,,,not_readable,小字标注,L1,缩略图不可辨
-1,3,楼层结构,剖面,多层楼垂直剖面，逐层人物活动,,,not_reported,剖面线描,L1,

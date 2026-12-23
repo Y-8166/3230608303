@@ -1,4 +1,0 @@
-﻿metric_id,category,item,value,unit,formula_or_basis,source_level
-M01,饼图,互联网使用率,75.9,%,图面数值,L1
-M02,饼图,其余比例,24.1,%,100-75.9,L2
-M03,统计,受侵害儿童比例,20,%,图面数值,L1

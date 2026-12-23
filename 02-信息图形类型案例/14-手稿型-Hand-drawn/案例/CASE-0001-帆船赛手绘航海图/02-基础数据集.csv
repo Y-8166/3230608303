@@ -1,9 +1,0 @@
-﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,标题,抬头,Skûtsjesilen / in beknopt bestek vanaf 1974,,,readable,手写大字,L1,
-1,2,航向1,罗盘,OVERSTAG（迎风换舷）,,,readable,罗盘箭头,L1,
-1,3,航向2,罗盘,GIJDEN / BAKBOORD / STUURBOORD,,,readable,罗盘标注,L1,
-2,1,旗语1,旗语图鉴,1 A/E — Albert Smit,,,readable,编号+旗帜,L1,
-2,2,旗语2,旗语图鉴,2 D — Twee Gebroeders,,,readable,编号+旗帜,L1,
-2,3,旗语3,旗语图鉴,3 C — Tjitte Mina,,,readable,编号+旗帜,L1,
-2,4,旗语14,旗语图鉴,14 W — Klaze van der Meulen,,,readable,编号+旗帜,L1,
-3,1,索具,图解,giekboom / gaffel / lieren / takel,,,readable,手绘部件标注,L1,

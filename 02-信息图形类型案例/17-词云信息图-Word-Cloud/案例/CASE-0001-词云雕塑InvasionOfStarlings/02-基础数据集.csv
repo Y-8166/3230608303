@@ -1,4 +1,0 @@
-﻿block_id,item_id,item_name,category,text_or_label,value,unit,value_status,visual_form,source_level,note
-1,1,标题短语,文本,Die Invasion der Stare,,,readable,雕塑上部大字,L1,
-1,2,文本性质,文本,德文叙事性语句（文学片段）,,,not_reported,密集文本,L1,非词频
-1,3,造型,图形,文本排成天使/人物雕塑形体,,,readable,词云式排版,L1,
